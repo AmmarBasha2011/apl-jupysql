@@ -1,0 +1,20 @@
+{
+  "name": "jupysql",
+  "package": "jupysql",
+  "version": "1.0.0",
+  "title": "مكتبة jupysql — مكتبة sql للغة APL للغة APL",
+  "description": "مكتبة sql للغة APL. كلمات عربية للغة APL تلف حزمة sql.",
+  "entry": "jupysql_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jupysql"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jupysql"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jupysql"
+}
